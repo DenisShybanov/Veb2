@@ -1,0 +1,7 @@
+fuction crateCounter ()
+ let =0
+  return function ()
+     coun++
+     return count 
+
+     const counter=createCounter
